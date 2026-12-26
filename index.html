@@ -1,85 +1,477 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aitymon Sholomer — Project & Program Management Researcher · PMP®</title>
-<meta name="description" content="Aitymon Sholomer, PMP — explainable AI for project/program management, monitoring & evaluation, nonprofit fraud-risk triage. MS Information Systems, Central Michigan University.">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aitymon Sholomer — Explainable AI for Project &amp; Program Management</title>
+<meta name="description" content="Aitymon Sholomer, PMP, studies explainable AI for project/program management, monitoring &amp; evaluation, and nonprofit fraud-risk triage. Central Michigan University.">
+<meta name="theme-color" content="#b8f5d0">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Aitymon Sholomer — Explainable AI for Project &amp; Program Management">
+<meta property="og:description" content="Explainable AI for project/program management, M&amp;E, and nonprofit programs. Central Michigan University.">
+<meta property="og:url" content="https://asholomer.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='%23b8f5d0' stroke='%230b0b0b' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Aitymon Sholomer","jobTitle":"Project & Program Management Researcher","email":"mailto:asholomer@gmail.com","url":"https://asholomer.github.io/","affiliation":{"@type":"Organization","name":"Central Michigan University"},"knowsAbout":["Explainable AI","Project management","Program management","Monitoring and evaluation","Nonprofit fraud-risk triage","Humanitarian programs"],"sameAs":["https://orcid.org/0009-0008-9593-8750","https://scholar.google.com/citations?user=IxOcvDMAAAAJ","https://www.linkedin.com/in/aitymon-sholomer-pmp","https://github.com/asholomer"]}
+</script>
 <style>
-body{font-family:Georgia,'Times New Roman',serif;margin:0;color:#17222e;background:#fbfbf9;line-height:1.7}
-.wrap{max-width:900px;margin:auto;padding:0 24px}
-header{padding:70px 0 36px;border-bottom:3px solid #123a5f}
-.kicker{font-family:Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#1763a6;font-size:.85em}
-h1{font-size:2.8em;margin:.15em 0;line-height:1.1;color:#123a5f}
-.lede{font-size:1.18em}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:28px 0}
-.fact{border-top:2px solid #d9e6f2;padding-top:8px}.fact b{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:.8em;color:#1763a6}
-section{padding:38px 0;border-bottom:1px solid #e3e8ee}
-.num{font-family:Arial,sans-serif;color:#1763a6;letter-spacing:.12em}
-h2{font-size:2em;color:#123a5f;margin:.1em 0 .4em} h3{color:#123a5f;margin-bottom:.2em}
-.stage{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;font-size:.82em;color:#1763a6;margin-top:26px}
-a{color:#1763a6}.date{font-family:Arial,sans-serif;color:#5a6b7c;font-size:.92em}
-footer{padding:30px 0 50px;color:#5a6b7c;font-family:Arial,sans-serif;font-size:.92em}
-</style></head><body><div class="wrap">
-<header>
-<div class="kicker">Project &amp; Program Management Researcher · PMP® · Central Michigan University</div>
+:root{
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #0b0b0b);
+  --ink: light-dark(#0b0b0b, #f2f2f2);
+  --mute: light-dark(#555555, #a3a3a3);
+  --line: light-dark(#0b0b0b, #2c2c2c);
+  --soft: light-dark(#e9e9e9, #1c1c1c);
+  --mint: #b8f5d0;
+  --field: light-dark(#b8f5d0, #121212);
+  --link: light-dark(#0b0b0b, #b8f5d0);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:"Space Grotesk","Inter",sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0}
+p{margin:0}
+ul,ol,dl{list-style:none;margin:0;padding:0}
+dd{margin:0}
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+::selection{background:var(--mint);color:#0b0b0b}
+
+.skip{
+  position:absolute;left:16px;top:-60px;z-index:50;
+  background:var(--ink);color:var(--bg);padding:10px 16px;
+  font-weight:600;font-size:15px;text-decoration:none;border-radius:2px;
+}
+.skip:focus{top:12px}
+
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+
+/* ---------- header ---------- */
+.site-head{
+  position:sticky;top:0;z-index:40;background:var(--bg);
+  border-bottom:1px solid var(--line);
+}
+.head-in{
+  display:flex;align-items:center;justify-content:space-between;gap:24px;
+  padding-block:16px;padding-inline:max(5vw,16px);
+}
+.wordmark{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:"Space Grotesk","Inter",sans-serif;font-weight:700;font-size:17px;
+  letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap;
+}
+.wordmark:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.dot{
+  width:10px;height:10px;border-radius:50%;flex:none;
+  background:var(--mint);outline:1.5px solid var(--ink);
+}
+.site-head nav{display:flex;gap:28px}
+.site-head nav a{font-size:15px;color:var(--ink);text-decoration:none}
+.site-head nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+
+/* ---------- hero ---------- */
+.hero{border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:40px 6vw;align-items:center}
+.hero-grid>*{min-width:0}
+.kicker{
+  display:flex;align-items:center;gap:14px;
+  font-size:15px;color:var(--mute);margin-bottom:22px;
+}
+.kicker::before{content:"";width:28px;height:2px;background:var(--ink);flex:none}
+h1{font-size:clamp(40px,5.4vw,72px);letter-spacing:-.035em;line-height:1;margin-bottom:24px}
+.lede{font-size:18px;color:var(--mute);max-width:36em;margin-bottom:36px}
+.lede strong{color:var(--ink);font-weight:600}
+.facts{border-top:1.5px solid var(--ink);margin-bottom:32px}
+.facts .row{
+  display:grid;grid-template-columns:7.5em 1fr;gap:8px 24px;
+  padding:12px 0;border-bottom:1px solid var(--soft);
+}
+.facts dt{font-weight:600;font-size:14.5px}
+.facts dd{font-size:15px;color:var(--mute)}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;min-height:44px;padding:0 20px;
+  border:1.5px solid var(--ink);border-radius:2px;
+  font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;
+  background:transparent;
+}
+.btn-primary{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--mint);color:#0b0b0b;text-decoration:none}
+
+/* hero panel */
+.panel{border:1.5px solid var(--ink);background:var(--field);padding:clamp(24px,3vw,36px)}
+.panel-top{display:flex;align-items:center;gap:22px;margin-bottom:8px}
+.seal{
+  width:64px;height:64px;border-radius:50%;flex:none;
+  border:1.5px solid var(--ink);
+  display:flex;align-items:center;justify-content:center;
+  font-family:"Space Grotesk","Inter",sans-serif;font-weight:700;font-size:18px;letter-spacing:-.02em;
+}
+.pulse{flex:1;width:100%;height:56px;min-width:0;color:var(--ink)}
+.pulse polyline{fill:none;stroke:light-dark(#0b0b0b,#f2f2f2);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.stats li{
+  display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+  padding:14px 0;border-bottom:1px solid var(--soft);
+}
+.stats .lab{font-size:15px;color:var(--mute)}
+.stats strong{
+  font-family:"Space Grotesk","Inter",sans-serif;font-weight:700;font-size:30px;
+  letter-spacing:-.02em;line-height:1;white-space:nowrap;
+}
+.stats .lead strong{font-size:clamp(48px,5vw,64px)}
+.years{padding-top:20px}
+.yr{display:grid;grid-template-columns:3.2em 1fr 2.4em;gap:12px;align-items:center;margin:8px 0}
+.yr .y{font-size:14px;font-weight:600;color:var(--mute)}
+.yr .track{height:8px;background:var(--soft)}
+.yr .fill{display:block;height:100%;background:var(--ink)}
+.yr .c{font-size:14.5px;font-weight:600;text-align:right}
+.panel .foot{font-size:13.5px;color:var(--mute);margin-top:14px}
+
+/* ---------- sections ---------- */
+.band-sec{border-top:1px solid var(--line)}
+#research{border-top:none}
+.sec-head{
+  display:grid;grid-template-columns:1fr minmax(0,38rem);gap:16px 6vw;
+  align-items:end;margin-bottom:clamp(28px,4vw,44px);
+}
+.no{
+  font-size:15px;font-weight:600;color:var(--mute);
+  text-transform:uppercase;letter-spacing:.08em;margin-bottom:14px;
+}
+.sec-head h2{font-size:clamp(34px,4.4vw,54px);line-height:1.02;letter-spacing:-.035em}
+.sec-sum{color:var(--mute);font-size:16px}
+
+/* research areas */
+.areas{display:grid;grid-template-columns:repeat(3,1fr)}
+.area{padding-right:28px}
+.area + .area{border-left:1px solid var(--soft);padding-left:28px}
+.area .idx{font-size:14px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.08em;margin-bottom:14px}
+.area h3{font-size:22px;margin-bottom:12px}
+.area p{color:var(--mute);font-size:15.5px}
+.area p strong{color:var(--ink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(32px,4vw,48px)}
+.tags li{
+  border:1px solid var(--soft);border-radius:999px;
+  padding:6px 14px;font-size:14px;color:var(--mute);
+}
+
+/* publications */
+.pub{
+  display:grid;grid-template-columns:1fr 200px;gap:16px 40px;align-items:center;
+  padding:20px 0;border-top:1px solid var(--soft);
+}
+.pub h3{font-size:19px;line-height:1.3}
+.pub h3 a{color:var(--ink);text-decoration:none}
+.pub h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.pub .meta{color:var(--mute);font-size:14.5px;margin-top:6px}
+.pub .meta strong{color:var(--ink);font-weight:600}
+.cite .track{height:8px;background:var(--soft);margin-bottom:8px}
+.cite .fill{display:block;height:100%;background:var(--ink)}
+.cite .n{
+  display:block;text-align:right;
+  font-family:"Space Grotesk","Inter",sans-serif;font-weight:700;font-size:20px;line-height:1;
+}
+.pub-cap{color:var(--mute);font-size:14.5px;margin-top:16px}
+
+.inset{
+  display:grid;grid-template-columns:1.2fr 1fr;gap:32px 6vw;
+  border:1.5px solid var(--ink);padding:clamp(24px,3.5vw,40px);
+  margin-top:clamp(32px,4vw,48px);
+}
+.inset h3{font-size:clamp(24px,2.6vw,32px);letter-spacing:-.03em;margin-bottom:16px}
+.inset p{color:var(--mute);font-size:15.5px;margin-bottom:24px}
+.inset p strong{color:var(--ink);font-weight:600}
+.specs .row{
+  display:flex;justify-content:space-between;align-items:baseline;gap:20px;
+  padding:10px 0;border-bottom:1px solid var(--soft);
+}
+.specs dt{color:var(--mute);font-size:14.5px}
+.specs dd{font-weight:600;font-size:14.5px;text-align:right}
+
+/* experience */
+.exp-grid{display:grid;grid-template-columns:1.9fr 1fr;gap:48px 6vw}
+.job{
+  display:grid;grid-template-columns:9.5em 1fr;gap:8px 32px;
+  padding:26px 0;border-top:1px solid var(--soft);
+}
+.job .when{font-size:14.5px;font-weight:600;color:var(--mute);padding-top:4px}
+.job h3{font-size:21px;margin-bottom:4px}
+.job .org{color:var(--mute);font-size:15px;margin-bottom:12px}
+.job ul li{
+  position:relative;padding-left:22px;margin:6px 0;
+  color:var(--mute);font-size:15.5px;
+}
+.job ul li::before{
+  content:"";position:absolute;left:0;top:.42em;
+  width:8px;height:8px;background:var(--mint);outline:1.5px solid var(--ink);
+}
+.side-label{
+  font-size:15px;font-weight:600;color:var(--mute);
+  text-transform:uppercase;letter-spacing:.08em;margin-bottom:18px;
+}
+.edu-card{border:1.5px solid var(--ink);padding:20px 22px;margin-bottom:16px}
+.edu-card.mint{background:var(--mint);color:#0b0b0b}
+.edu-card .deg{font-family:"Space Grotesk","Inter",sans-serif;font-weight:700;font-size:19px;letter-spacing:-.02em;line-height:1.25}
+.edu-card .school{color:var(--mute);font-size:14.5px;margin-top:6px}
+.edu-card.mint .school{color:rgba(11,11,11,.65)}
+.edu-card .yr2{font-size:14px;font-weight:600;margin-top:10px}
+.certs{margin-top:36px}
+.certs li{
+  display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+  padding:10px 0;border-bottom:1px solid var(--soft);font-size:15px;
+}
+.certs .d{color:var(--mute);font-size:14.5px;white-space:nowrap}
+
+/* recognition */
+.recog{display:grid;grid-template-columns:1fr 1fr;gap:0 6vw}
+.recog .row{padding:20px 0;border-top:1px solid var(--soft)}
+.recog h3{font-size:19px;margin-bottom:6px}
+.recog p{color:var(--mute);font-size:14.5px}
+.venues-label{
+  font-size:15px;font-weight:600;color:var(--mute);
+  text-transform:uppercase;letter-spacing:.08em;
+  margin:clamp(36px,4.5vw,52px) 0 18px;
+}
+.venues{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  border:1.5px solid var(--ink);
+}
+.venues li{
+  padding:20px 22px;
+  border-right:1px solid var(--soft);border-bottom:1px solid var(--soft);
+}
+.venues li:nth-child(3n){border-right:none}
+.venues li:nth-last-child(-n+3){border-bottom:none}
+.venues li:hover{background:var(--mint);color:#0b0b0b}
+.venues .t{font-family:"Space Grotesk","Inter",sans-serif;font-weight:700;font-size:17px;letter-spacing:-.02em;line-height:1.3}
+.venues .d{color:var(--mute);font-size:14.5px;margin-top:6px}
+.venues li:hover .d{color:rgba(11,11,11,.65)}
+.venues .s{font-size:14px;font-weight:600;margin-top:12px}
+
+/* contact + footer */
+.contact-band{background:var(--mint);color:#0b0b0b;border-top:1.5px solid #0b0b0b}
+.contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:36px 6vw}
+.contact-band .no{color:rgba(11,11,11,.6)}
+.contact-band h2{font-size:clamp(34px,4.4vw,54px);line-height:1.02;letter-spacing:-.035em;margin-bottom:20px}
+.contact-band .note{color:rgba(11,11,11,.7);font-size:16px;max-width:34em;margin-bottom:28px}
+.big-mail{
+  font-family:"Space Grotesk","Inter",sans-serif;font-weight:700;
+  font-size:clamp(22px,2.8vw,34px);letter-spacing:-.03em;line-height:1.15;
+  color:#0b0b0b;word-break:break-all;
+}
+.clinks li{border-bottom:1px solid rgba(11,11,11,.25)}
+.clinks a{
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:14px 2px;font-weight:600;font-size:16px;color:#0b0b0b;text-decoration:none;
+}
+.clinks a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.clinks .where{font-weight:400;font-size:15px;color:rgba(11,11,11,.65);text-align:right;word-break:break-all}
+footer{
+  background:var(--mint);color:#0b0b0b;border-top:1.5px solid #0b0b0b;
+}
+.foot-in{
+  display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+  padding-block:18px;padding-inline:max(5vw,16px);font-size:14px;
+}
+.foot-in a{color:#0b0b0b;font-weight:600;text-decoration:none}
+.foot-in a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr}
+  .sec-head{grid-template-columns:1fr;align-items:start}
+  .areas{grid-template-columns:1fr}
+  .area{padding-right:0;padding:24px 0;border-top:1px solid var(--soft)}
+  .area:first-child{border-top:none;padding-top:0}
+  .area + .area{border-left:none;padding-left:0}
+  .inset{grid-template-columns:1fr}
+  .exp-grid{grid-template-columns:1fr}
+  .venues{grid-template-columns:1fr 1fr}
+  .venues li:nth-child(3n){border-right:1px solid var(--soft)}
+  .venues li:nth-child(2n){border-right:none}
+  .venues li:nth-last-child(-n+3){border-bottom:1px solid var(--soft)}
+  .venues li:nth-last-child(-n+2){border-bottom:none}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  html{scroll-padding-top:96px}
+  .head-in{padding-block:12px;flex-wrap:wrap;row-gap:6px}
+  .wordmark{font-size:15.5px}
+  .site-head nav{gap:18px}
+  .site-head nav a{font-size:14px}
+  .facts .row{grid-template-columns:1fr;gap:2px}
+  .pub{grid-template-columns:1fr}
+  .cite{max-width:260px}
+  .cite .n{text-align:left}
+  .job{grid-template-columns:1fr;gap:4px}
+  .job .when{padding-top:0}
+  .recog{grid-template-columns:1fr}
+  .venues{grid-template-columns:1fr}
+  .venues li{border-right:none!important;border-bottom:1px solid var(--soft)!important}
+  .venues li:last-child{border-bottom:none!important}
+  .clinks a{flex-direction:column;align-items:flex-start;gap:2px}
+  .clinks .where{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+@media print{
+  .site-head{position:static}
+  .btn-row,.inset .btn{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap head-in">
+<a class="wordmark" href="#top"><span class="dot" aria-hidden="true"></span>Aitymon Sholomer</a>
+<nav aria-label="Primary"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" id="top"><div class="wrap band hero-grid"><div>
+<p class="kicker">Project &amp; Program Management Researcher · PMP® · Central Michigan University</p>
 <h1>Aitymon Sholomer</h1>
-<p class="lede">I study how <b>explainable AI</b> can help managers see risk early, explain decisions clearly, and improve <b>nonprofit and humanitarian programs</b>. Before research, I spent more than five years running community development programs with World Vision Bangladesh, so I design tools for the programs I used to manage.</p>
-<div class="facts">
-<div class="fact"><b>Position</b><br>Independent Researcher · Warren, Michigan, USA</div>
-<div class="fact"><b>Research</b><br>Explainable AI for project/program management, M&amp;E, and nonprofit fraud-risk triage</div>
-<div class="fact"><b>Education</b><br>M.S. in Information Systems, Project Management concentration, Central Michigan University</div>
+<p class="lede">I study how <strong>explainable AI</strong> can help managers see risk early, explain decisions clearly, and improve <strong>nonprofit and humanitarian programs</strong>. Before research, I spent more than five years running community development programs with World Vision Bangladesh, so I design tools for the programs I used to manage.</p>
+<dl class="facts">
+<div class="row"><dt>Position</dt><dd>Independent Researcher, Warren, Michigan, USA</dd></div>
+<div class="row"><dt>Research</dt><dd>Explainable AI for project/program management, monitoring &amp; evaluation, and nonprofit fraud-risk triage</dd></div>
+<div class="row"><dt>Education</dt><dd>M.S. in Information Systems, Project Management concentration, Central Michigan University</dd></div>
+</dl>
+<div class="btn-row">
+<a class="btn btn-primary" href="https://scholar.google.com/citations?user=IxOcvDMAAAAJ">Google Scholar ↗</a>
+<a class="btn" href="https://orcid.org/0009-0008-9593-8750">ORCID ↗</a>
+<a class="btn" href="https://github.com/asholomer">GitHub ↗</a>
+</div></div>
+<aside class="panel" aria-label="Research metrics">
+<div class="panel-top"><div class="seal" aria-hidden="true">AS</div>
+<svg class="pulse" viewBox="0 0 320 56" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polyline vector-effect="non-scaling-stroke" points="0,40 34,40 44,16 54,48 64,40 108,40 118,8 128,50 138,40 182,40 192,24 202,40 244,40 254,14 264,46 274,40 320,40"/></svg></div>
+<ul class="stats">
+<li class="lead"><span class="lab">Citations (Google Scholar)</span><strong>11</strong></li>
+<li><span class="lab">h-index</span><strong>2</strong></li>
+<li><span class="lab">Journal papers</span><strong>4</strong></li>
+<li><span class="lab">Years in program management</span><strong>5+</strong></li>
+</ul>
+<div class="years" role="img" aria-label="Publications by year: 1 in 2026, 2 in 2025, 1 in 2024">
+<div class="yr"><span class="y">2026</span><span class="track"><span class="fill" style="width:50%"></span></span><span class="c">1</span></div>
+<div class="yr"><span class="y">2025</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="c">2</span></div>
+<div class="yr"><span class="y">2024</span><span class="track"><span class="fill" style="width:50%"></span></span><span class="c">1</span></div>
 </div>
-<p><a href="mailto:asholomer@gmail.com">asholomer@gmail.com</a> · <a href="https://www.linkedin.com/in/aitymon-sholomer-pmp">LinkedIn</a> · <a href="https://orcid.org/0009-0008-9593-8750">ORCID</a> · <a href="https://scholar.google.com/citations?user=IxOcvDMAAAAJ">Google Scholar</a> · <a href="https://github.com/asholomer">GitHub</a></p>
-</header>
+<p class="foot">Publications by year, as listed below.</p>
+</aside></div></section>
 
-<section><div class="num">01 — Research</div><h2>Research</h2>
-<p>One programme, three questions: warn before a project fails, triage fraud risk fairly, and learn faster after a shock.</p>
-<div class="stage">Stage 1 · Before failure</div>
-<h3>Leakage-Free Explainable Early Warning for At-Risk Development Projects</h3>
-<p>Early-warning models that use only information available at approval stage — no leakage from final outcomes — with explanations a program manager can act on. Manuscript in preparation.</p>
-<div class="stage">Stage 2 · During operations</div>
-<h3>Explainable AI Fraud-Risk Triage for U.S. Nonprofits</h3>
-<p>Explainable triage that helps small nonprofit teams decide which transactions and cases need human review first, and why.</p>
-<div class="stage">Stage 3 · After a shock</div>
-<h3>Explainable AI-Augmented M&amp;E for Post-Shock Recovery in U.S. Nonprofit and Humanitarian Programs</h3>
-<p>Monitoring and evaluation support that turns field data into clear, explainable recovery decisions after crises.</p>
-</section>
+<section class="band-sec" id="research" aria-labelledby="research-h"><div class="wrap band">
+<div class="sec-head"><div><p class="no">01 — Research</p><h2 id="research-h">Research</h2></div>
+<p class="sec-sum">One programme, three stages: warn before a project fails, triage risk while it runs, and learn faster after a shock.</p></div>
+<div class="areas">
+<article class="area"><p class="idx">Stage 1 · Before failure</p><h3>Leakage-Free Explainable Early Warning for At-Risk Development Projects</h3>
+<p>Early-warning models that use only information available at approval stage — no leakage from final outcomes — with explanations a program manager can act on. Manuscript in preparation.</p></article>
+<article class="area"><p class="idx">Stage 2 · During operations</p><h3>Explainable AI Fraud-Risk Triage for U.S. Nonprofits</h3>
+<p>Explainable triage that helps small nonprofit teams decide which transactions and cases need human review first, and why — so limited staff time goes where risk is highest.</p></article>
+<article class="area"><p class="idx">Stage 3 · After a shock</p><h3>Explainable AI-Augmented M&amp;E for Post-Shock Recovery</h3>
+<p>Monitoring and evaluation support for U.S. nonprofit and humanitarian programs that turns field data into clear, explainable recovery decisions after crises.</p></article>
+</div>
+<ul class="tags" aria-label="Expertise"><li>Explainable AI</li><li>Project management</li><li>Program management</li><li>Monitoring &amp; evaluation</li><li>Fraud-risk triage</li><li>Humanitarian programs</li><li>Nonprofit management</li><li>Training &amp; capacity building</li><li>Donor reporting</li><li>Decision support</li></ul>
+</div></section>
 
-<section><div class="num">02 — Publications</div><h2>Publications</h2>
-<p>Four journal papers and two conference presentations. 11 citations, h-index 2 (Google Scholar, December 2026).</p>
-<ol>
-<li>Sazu, A. H., Alam, M. M., &amp; Sholomer, A. (2026). Business Analytics for Cyber Fraud Resilience Using Explainable AI to Detect Adaptive Synthetic Identities in Digital Account Opening. <i>Journal of Intelligent Decision Making and Information Science</i>, 3(12s), 2898–2916. <a href="https://doi.org/10.17762/jidmis.v3.3714">doi:10.17762/jidmis.v3.3714</a></li>
-<li>Alam, M. M., &amp; Sholomer, A. (2025). Cyber Resilience: From Payday to Prevention — A Proactive Framework to Counter the Projected $275 Billion Ransomware Economy by 2031. <i>Journal of Computer Science and Technology Studies</i>, 7(9), 804–810. <a href="https://doi.org/10.32996/jcsts.2025.7.9.93">doi:10.32996/jcsts.2025.7.9.93</a></li>
-<li>Zhinuk, F., Sholomer, A., Ahmed, M. S., &amp; Sarkar, S. (2025). Adaptive AI-Powered Decision Support Systems for Strategic Business Management in Uncertain Markets. <i>Journal of Computer Science and Technology Studies</i>, 7(8), 161–171.</li>
-<li>Alam, M. M., Sholomer, A., &amp; Sayem. (2024). The $12.5 Billion Lesson: Inside the Fraud Economy That Drives Record Cybercrime Losses. <i>Journal of Computer Science and Technology Studies</i>, 6(4), 184–188.</li>
-</ol>
-<h3>Conference presentations</h3>
-<p><b>“AI-Driven Predictive Cybersecurity: Detecting and Preventing Threats to U.S. Critical Infrastructure Networks”</b> was presented online at AISS 2026 (paper #40233), December 2026.</p>
-<p><b>“Real-Time AI Detection and Mitigation of Cyber Threat and Anomalous Flows in Critical Infrastructure Services”</b> was presented at ICNGN 2026, Hong Kong (paper #297), December 2026.</p>
-</section>
+<section class="band-sec" id="publications" aria-labelledby="pubs-h"><div class="wrap band">
+<div class="sec-head"><div><p class="no">02 — Publications</p><h2 id="pubs-h">Publications</h2></div>
+<p class="sec-sum">Four journal papers and two conference presentations. 11 citations, h-index 2 (Google Scholar, December 2026).</p></div>
 
-<section><div class="num">03 — Experience</div><h2>Experience</h2>
-<p>More than five years in humanitarian program management in Bangladesh — program implementation, monitoring and evaluation, training, donor reporting, and stakeholder coordination.</p>
-<p class="date">2018 – 2024</p><h3>Program Officer / Junior Program Officer / Program Intern</h3>
-<p>World Vision Bangladesh, Sylhet</p><ul>
-<li>Community development programs serving 3,000+ beneficiaries.</li>
+<div class="pub"><div><h3><a href="https://doi.org/10.17762/jidmis.v3.3714">Business Analytics for Cyber Fraud Resilience Using Explainable AI to Detect Adaptive Synthetic Identities in Digital Account Opening</a></h3>
+<p class="meta">A. H. Sazu, Md Mahbubul Alam &amp; <strong>Aitymon Sholomer</strong>. <em>Journal of Intelligent Decision Making and Information Science</em>, 3(12s), 2898–2916, 2026.</p></div>
+<div class="cite" role="img" aria-label="5 citations"><div class="track"><span class="fill" style="width:83%"></span></div><span class="n">5</span></div></div>
+
+<div class="pub"><div><h3>Adaptive AI-Powered Decision Support Systems for Strategic Business Management in Uncertain Markets</h3>
+<p class="meta">F. Zhinuk, <strong>Aitymon Sholomer</strong>, M. S. Ahmed &amp; S. Sarkar. <em>Journal of Computer Science and Technology Studies</em>, 7(8), 161–171, 2025.</p></div>
+<div class="cite" role="img" aria-label="6 citations"><div class="track"><span class="fill" style="width:100%"></span></div><span class="n">6</span></div></div>
+
+<div class="pub"><div><h3><a href="https://doi.org/10.32996/jcsts.2025.7.9.93">Cyber Resilience: From Payday to Prevention — A Proactive Framework to Counter the Projected $275 Billion Ransomware Economy by 2031</a></h3>
+<p class="meta">Md Mahbubul Alam &amp; <strong>Aitymon Sholomer</strong>. <em>Journal of Computer Science and Technology Studies</em>, 7(9), 804–810, 2025.</p></div>
+<div class="cite" role="img" aria-label="Citation count not yet listed"><div class="track"><span class="fill" style="width:0%"></span></div><span class="n">—</span></div></div>
+
+<div class="pub"><div><h3>The $12.5 Billion Lesson: Inside the Fraud Economy That Drives Record Cybercrime Losses</h3>
+<p class="meta">Md Mahbubul Alam, <strong>Aitymon Sholomer</strong> &amp; Sayem. <em>Journal of Computer Science and Technology Studies</em>, 6(4), 184–188, 2024.</p></div>
+<div class="cite" role="img" aria-label="Citation count not yet listed"><div class="track"><span class="fill" style="width:0%"></span></div><span class="n">—</span></div></div>
+
+<p class="pub-cap">Citation counts: Google Scholar, December 2026.</p>
+<div class="inset"><div><h3>Conference presentations</h3>
+<p><strong>“Real-Time AI Detection and Mitigation of Cyber Threat and Anomalous Flows in Critical Infrastructure Services”</strong> was presented at ICNGN 2026, Hong Kong. <strong>“AI-Driven Predictive Cybersecurity: Detecting and Preventing Threats to U.S. Critical Infrastructure Networks”</strong> was presented online at AISS 2026.</p>
+<a class="btn" href="https://github.com/asholomer">Research code on GitHub ↗</a></div>
+<dl class="specs">
+<div class="row"><dt>AISS 2026</dt><dd>Presented Dec 2026 · paper #40233</dd></div>
+<div class="row"><dt>ICNGN 2026</dt><dd>Presented Dec 2026 · paper #297</dd></div>
+<div class="row"><dt>Google Scholar</dt><dd>11 citations · h-index 2</dd></div>
+</dl></div>
+</div></section>
+
+<section class="band-sec" id="experience" aria-labelledby="exp-h"><div class="wrap band">
+<div class="sec-head"><div><p class="no">03 — Experience</p><h2 id="exp-h">Experience</h2></div>
+<p class="sec-sum">More than five years in humanitarian program management in Bangladesh — program implementation, monitoring and evaluation, training, donor reporting, and stakeholder coordination.</p></div>
+<div class="exp-grid"><div>
+<article class="job"><p class="when">2022 – 2024</p><div><h3>Program Officer</h3><p class="org">World Vision Bangladesh, Sylhet</p><ul>
+<li>Managed community development programs serving 3,000+ beneficiaries.</li>
 <li>Supervised 5 field staff and coordinated 20+ volunteers.</li>
-<li>Delivered 120+ training sessions; developed training curricula and learning materials.</li>
-<li>M&amp;E, KPI tracking, field data collection, and donor/performance reporting.</li></ul>
-<p class="date">2017 – 2018</p><h3>Sales Support / Customer Care</h3><p>Berger Paints Bangladesh</p>
-</section>
+<li>Monitoring and evaluation, KPI tracking, and donor/performance reporting.</li></ul></div></article>
+<article class="job"><p class="when">2019 – 2022</p><div><h3>Junior Program Officer</h3><p class="org">World Vision Bangladesh, Sylhet</p><ul>
+<li>Delivered training sessions and developed training curricula and learning materials for adult learners.</li>
+<li>Field data collection, stakeholder coordination, and program documentation.</li></ul></div></article>
+<article class="job"><p class="when">2018 – 2019</p><div><h3>Program Intern</h3><p class="org">World Vision Bangladesh, Sylhet</p><ul>
+<li>Supported program implementation, awareness programs, and community engagement.</li></ul></div></article>
+<article class="job"><p class="when">2017 – 2018</p><div><h3>Sales Support / Customer Care</h3><p class="org">Berger Paints Bangladesh</p><ul>
+<li>Customer service and sales support operations.</li></ul></div></article>
+</div>
+<aside><p class="side-label">Education</p>
+<div class="edu-card mint"><p class="deg">M.S. in Information Systems (Project Management)</p><p class="school">Central Michigan University, Mount Pleasant, Michigan, USA</p><p class="yr2">2024 – 2026</p></div>
+<div class="edu-card"><p class="deg">MBA</p><p class="school">Leading University, Bangladesh</p><p class="yr2">2017</p></div>
+<div class="edu-card"><p class="deg">BBA in Human Resource Management</p><p class="school">Leading University, Bangladesh</p><p class="yr2">2015</p></div>
+<div class="certs"><p class="side-label">Certifications</p><ul>
+<li><span>Project Management Professional (PMP®)</span><span class="d">2026</span></li>
+<li><span>Lean Six Sigma Green Belt</span><span class="d">2026</span></li>
+<li><span>IBM Generative AI for Project Managers</span><span class="d">2026</span></li>
+<li><span>CPR / First Aid</span></li>
+</ul></div></aside>
+</div></div></section>
 
-<section><div class="num">04 — Recognition</div><h2>Recognition &amp; Credentials</h2>
-<h3>Project Management Professional (PMP®)</h3><p>Project Management Institute, August 2026.</p>
-<h3>Lean Six Sigma Green Belt</h3><p>Central Michigan University, College of Business Administration, May 2026.</p>
-<h3>IBM Generative AI for Project Managers</h3><p>Specialization completed November 2026.</p>
-<h3>Education</h3><ul>
-<li>M.S. in Information Systems (Project Management), Central Michigan University, 2026</li>
-<li>MBA, Leading University, Bangladesh, 2017</li>
-<li>BBA in Human Resource Management, Leading University, Bangladesh, 2015</li></ul>
-<h3>Profiles</h3><ul>
-<li><a href="https://orcid.org/0009-0008-9593-8750">ORCID 0009-0008-9593-8750</a></li>
-<li><a href="https://scholar.google.com/citations?user=IxOcvDMAAAAJ">Google Scholar</a></li>
-<li><a href="https://www.researchgate.net/profile/Aitymon-Sholomer">ResearchGate</a></li>
-<li><a href="https://www.linkedin.com/in/aitymon-sholomer-pmp">LinkedIn</a></li></ul>
-</section>
-<footer>© 2026 Aitymon Sholomer · Warren, Michigan, USA · <a href="mailto:asholomer@gmail.com">asholomer@gmail.com</a></footer>
-</div></body></html>
+<section class="band-sec" id="recognition" aria-labelledby="rec-h"><div class="wrap band">
+<div class="sec-head"><div><p class="no">04 — Recognition</p><h2 id="rec-h">Recognition</h2></div>
+<p class="sec-sum">PMP®-certified project manager and researcher connecting explainable AI with nonprofit and humanitarian program performance.</p></div>
+<div class="recog">
+<div class="row"><h3>Project Management Professional (PMP®)</h3><p>Project Management Institute, August 2026.</p></div>
+<div class="row"><h3>Lean Six Sigma Green Belt</h3><p>Central Michigan University, College of Business Administration, May 2026.</p></div>
+<div class="row"><h3>120+ training sessions delivered</h3><p>Training curricula and learning materials for adult learners in community development programs, World Vision Bangladesh.</p></div>
+<div class="row"><h3>Two conference presentations in 2026</h3><p>ICNGN 2026, Hong Kong (paper #297) and AISS 2026 online (paper #40233).</p></div>
+<div class="row"><h3>11 citations · h-index 2</h3><p>Google Scholar, December 2026.</p></div>
+</div>
+<p class="venues-label">Research profiles</p>
+<ul class="venues">
+<li><p class="t">ORCID</p><p class="d">Researcher identifier</p><p class="s">0009-0008-9593-8750</p></li>
+<li><p class="t">Google Scholar</p><p class="d">Publications &amp; citations</p><p class="s">11 citations · h-index 2</p></li>
+<li><p class="t">ResearchGate</p><p class="d">Research profile</p><p class="s">Aitymon Sholomer</p></li>
+<li><p class="t">LinkedIn</p><p class="d">Professional profile</p><p class="s">in/aitymon-sholomer-pmp</p></li>
+<li><p class="t">GitHub</p><p class="d">Code &amp; website</p><p class="s">asholomer</p></li>
+</ul>
+</div></section>
+
+<section class="contact-band" id="contact" aria-labelledby="contact-h"><div class="wrap band contact-grid">
+<div><p class="no">05 — Contact</p><h2 id="contact-h">Get in touch</h2>
+<p class="note">For research collaboration, peer review, or program management opportunities, email is fastest.</p>
+<a class="big-mail" href="mailto:asholomer@gmail.com">asholomer@gmail.com</a></div>
+<ul class="clinks">
+<li><a href="https://orcid.org/0009-0008-9593-8750"><span>ORCID ↗</span><span class="where">0009-0008-9593-8750</span></a></li>
+<li><a href="https://scholar.google.com/citations?user=IxOcvDMAAAAJ"><span>Google Scholar ↗</span><span class="where">11 citations · h-index 2</span></a></li>
+<li><a href="https://www.linkedin.com/in/aitymon-sholomer-pmp"><span>LinkedIn ↗</span><span class="where">in/aitymon-sholomer-pmp</span></a></li>
+<li><a href="https://github.com/asholomer"><span>GitHub ↗</span><span class="where">asholomer</span></a></li>
+<li><a href="https://www.researchgate.net/profile/Aitymon-Sholomer"><span>ResearchGate ↗</span><span class="where">Aitymon Sholomer</span></a></li>
+</ul></div></section>
+</main>
+<footer><div class="wrap foot-in"><span>© 2026 Aitymon Sholomer</span><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
